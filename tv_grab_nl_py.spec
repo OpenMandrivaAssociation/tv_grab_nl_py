@@ -1,10 +1,10 @@
 Summary:	XMLTV compatible grabber for Dutch TV
 Name:		tv_grab_nl_py
 Version:	r92
-Release:	3
+Release:	4
 License:	GPL
 Group:		Video
-URL:		https://code.google.com/p/tvgrabnlpy/
+URL:		https://github.com/tvgrabbers/tvgrabnlpy
 Source0:	http://tvgrabnlpy.googlecode.com/files/%{name}-%{version}
 BuildArch:	noarch
 BuildRoot:	%{_tmppath}/%{name}-%{version}-buildroot
